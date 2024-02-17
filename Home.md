@@ -9,13 +9,29 @@ Antes de comenzar a plantear una solución, pensamos en que dispositivos de red 
 
 ![image](https://github.com/Jd1ego/redesLabs/assets/140421850/c05579a3-dcf4-4019-ba95-a0bda37908cc)
 
-<small>*Fig 1.* </small>
+*Fig 1.* 
 
 -**Cable módem**
 
 ![image](https://github.com/Jd1ego/redesLabs/assets/140421850/4732b7d5-1554-44c3-8a75-21d042a6b648)
 
 *Fig 2.*
+
+-**Dispositivo CloudPT de Cisco Packet Tracer**
+
+![image](https://github.com/Jd1ego/redesLabs/assets/140421850/35de42fd-067a-4c8a-a080-b4bcf96856db)
+
+*Fig 3.*
+
+-**Servidor**
+
+![image](https://github.com/Jd1ego/redesLabs/assets/140421850/13f24d67-4d6f-4907-9d6e-964436f0b0cf)
+
+*Fig 4.*
+
+Las funciones de los dispositivos router y módem consisten en distribuir la señal de internet entre los dispositivos presentes y conectar la red local con la compañía proveedora de internet(ISP) respectivamente (información dada por la página de Movistar)
+
+
 
 
 
@@ -32,4 +48,8 @@ Antes de comenzar a plantear una solución, pensamos en que dispositivos de red 
 **Fig.1** tomada de: *https://www.easy.com.co/router-inalambrico-sat-wr5300n/p*
 
 **Fig.2** tomada de: *https://microdynesas.com/712-cable-modems*
+
+**Fig.3** tomada de: *https://tumble1999.github.io/old/how-to/2017/05/14/how-to-recreate-the-internet-in-packet-tracer/*
+
+**Movistar** información tomada de: *https://ww2.movistar.cl/blog/post/conoce-la-diferencia-entre-modem-y-router/#:~:text=El%20router%20es%20un%20aparato,de%20datos%20de%20tu%20hogar.*
 
