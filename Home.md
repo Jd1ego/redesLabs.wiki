@@ -29,9 +29,15 @@ Antes de comenzar a plantear una solución, pensamos en que dispositivos de red 
 
 *Fig 4.*
 
-Las funciones de los dispositivos router y módem consisten en distribuir la señal de internet entre los dispositivos presentes y conectar la red local con la compañía proveedora de internet(ISP) respectivamente (información dada por la página de Movistar)
+Las funciones de los dispositivos router y módem consisten en distribuir la señal de internet entre los dispositivos presentes y conectar la red local con la compañía proveedora de internet(ISP) respectivamente (información dada por la página de Movistar), paralelamente, el dispositivo CloudPT de Cisco Packet Tracer representa la conexión a internet. Por otro lado, un servidor es *un ordenador especialmente diseñado para procesar información y programas, y distribuirlos a los ordenadores conectados a él.*(FactoríaBIZ), es en este dispositivo donde se alojará la página web de Netflix.
 
+Ahora bien, con los dispositivos identificados, el siguiente paso fue introducirlos en la simulación de Packet Tracer para así realizar sus respectivas configuraciones:
 
+El primer paso fue (aqui ponga lo de las conexiones de cables entre los dispositivos xd)
+
+En segundo lugar, nos dispusimos a configurar las direcciones IP de los dispositivos personales de la casa (Laptop, PC y celulares) con la ayuda de **DHCP**(Protocolo de configuración dinámica de host), la función de dicha herramienta es la de *asignar de manera dinámica y automática una dirección IP [...] desde el router hacia los equipos de la red local*(Sergio de Luz, Redes Zone). Además de la dirección IP, también era necesario definir el DNS Server, pues sin este, la conexión no tendría una dirección para el servidor deseado, por lo que, desde la pestaña de GUI del Router inalámbrico, introducimos una dirección DNS, la dirección IP ya estaba establecida debido a que para el Router también se habilitó el DHCP, de esta forma, tenemos la dirección DNS que se usará para conectar los dispositivos de red con el servidor.
+
+En siguiente lugar ( aqui explique lo de la configuracion dhcp del server xd y el http para la pagina).
 
 
 
@@ -52,4 +58,10 @@ Las funciones de los dispositivos router y módem consisten en distribuir la se�
 **Fig.3** tomada de: *https://tumble1999.github.io/old/how-to/2017/05/14/how-to-recreate-the-internet-in-packet-tracer/*
 
 **Movistar** información tomada de: *https://ww2.movistar.cl/blog/post/conoce-la-diferencia-entre-modem-y-router/#:~:text=El%20router%20es%20un%20aparato,de%20datos%20de%20tu%20hogar.*
+
+**FactoríaBIZ (11 Abril 2022)**: *https://www.factoriabiz.com/que-es-un-servidor-y-para-que-lo-necesito-en-mi-empresa/#:~:text=Un%20servidor%20es%20un%20ordenador,sea%20software%2C%20datos%2C%20etc.*
+
+Sergio de Luz (27 de Diciembre de 2023), Redes Zone: *https://www.redeszone.net/tutoriales/internet/que-es-protocolo-dhcp/*
+
+
 
