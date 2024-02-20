@@ -39,7 +39,15 @@ En segundo lugar, nos dispusimos a configurar las direcciones IP de los disposit
 
 En siguiente lugar se realizó la configuración del servidor, esto haciendo uso de la pestaña "services", llendo al apartado "DHCP" y se modificó el nombre de la pagina en el espacio que lleva por nombre "Poolname", en esta pestaña tambien es posible configurar el Gateway, DNS y la dirección IP.
 
+## Dificultades encontradas en el desarrollo de la solución
 
+En el proceso de diseño de la solución, nos encontramos con un inconveniente en la simulación realizada en Cisco Packet Tracer, puesto que teníamos todas las conexiones realizas apropiadamente, además de la visualización de la página ya creada, sin embargo, al momento de buscar la página en cualquiera de los dispositivos, esta no aparecía o no daba respuesta, se podría decir que fue un obstáculo en el desarrollo de la solución, aunque afortunadamente, logramos descifrar que el error se debía a una mala configuración de las direcciones IP y de DNS Server. Con el problema identificado, corregimos las direcciones y finalmente, la búsqueda de la página desde los dispositivos fue exitosa.
+
+## Conclusiones
+
+El desarrollo de la red de comunicación de datos nos ha permitido comprender la cantidad de procesos que se encuentran detrás de una acción tan simple como una búsqueda de internet, además de comprender la rigurosidad con la que se debe trabajar al momento de diseñar y realizar las conexiones, pues el mínimo error puede causar el mal funcionamiento de la red.
+
+Por último, nos dimos cuenta que si bien la herramienta del DHCP es eficaz para configurar de forma automática las direcciones IP de los dispositivos, sigue siendo necesario realizar ciertas configuraciones de forma manual, como por ejemplo, la configuración del DNS Server.
 
 
 
