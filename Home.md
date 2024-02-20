@@ -33,11 +33,11 @@ Las funciones de los dispositivos router y módem consisten en distribuir la se�
 
 Ahora bien, con los dispositivos identificados, el siguiente paso fue introducirlos en la simulación de Packet Tracer para así realizar sus respectivas configuraciones:
 
-El primer paso fue (aqui ponga lo de las conexiones de cables entre los dispositivos xd)
+El primer paso fue realizar las conexiones entre los equipos personales que requieran un medio dirigido y el wireless router situado en el hogar usando los puertos fast Ethernet y el puerto LAN de cada dispositivo respectivamente, a su vez este está conectado a un cable modem, ambas conexiones se realizan usando un cable "copper straight-through" o Ethernet par trenzado, la siguiente conexion se hizo con un cable coaxial, el cual conectó el cable modem a la nube usando uno de los puertos de este, por ultimo se realizaron las conexiones de lado del servidor de la compañia de streaming "nexflix" el cual en este caso se conectó usando un Ethernet par trenzado entre el servidor usando el puerto fast Ethernet y la nube.
 
 En segundo lugar, nos dispusimos a configurar las direcciones IP de los dispositivos personales de la casa (Laptop, PC y celulares) con la ayuda de **DHCP**(Protocolo de configuración dinámica de host), la función de dicha herramienta es la de *asignar de manera dinámica y automática una dirección IP [...] desde el router hacia los equipos de la red local*(Sergio de Luz, Redes Zone). Además de la dirección IP, también era necesario definir el DNS Server, pues sin este, la conexión no tendría una dirección para el servidor deseado, por lo que, desde la pestaña de GUI del Router inalámbrico, introducimos una dirección DNS, la dirección IP ya estaba establecida debido a que para el Router también se habilitó el DHCP, de esta forma, tenemos la dirección DNS que se usará para conectar los dispositivos de red con el servidor.
 
-En siguiente lugar ( aqui explique lo de la configuracion dhcp del server xd y el http para la pagina).
+En siguiente lugar se realizó la configuración del servidor, esto haciendo uso de la pestaña "services", llendo al apartado "DHCP" y se modificó el nombre de la pagina en el espacio que lleva por nombre "Poolname", en esta pestaña tambien es posible configurar el Gateway, DNS y la dirección IP.
 
 
 
